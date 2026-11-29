@@ -1,4 +1,4 @@
-# Open Pull Requests (app/red-hat-konflux) - 2026/11/28 12:30:50
+# Open Pull Requests (app/red-hat-konflux) - 2026/11/29 12:44:45
 repo | pr_id | title | date_created | url | author | ci_status
 ---|---|---|---|---|---|---
 ccx-smart-proxy | 1888 | Update Ruby dependencies | 2026-11-28T04:45:20Z | https://github.com/RedHatInsights/insights-results-smart-proxy/pull/1888 | app/red-hat-konflux | failed
