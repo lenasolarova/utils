@@ -1,6 +1,15 @@
-# Open Pull Requests (app/red-hat-konflux) - 2026/11/30 14:40:37
+# Open Pull Requests (app/red-hat-konflux) - 2026/12/01 22:01:07
 repo | pr_id | title | date_created | url | author | ci_status
 ---|---|---|---|---|---|---
+ccx-messaging | 1058 | chore(deps): update pre-commit hook renovatebot/pre-commit-hooks to v45.3.2 | 2026-12-01T06:06:26Z | https://github.com/RedHatInsights/insights-ccx-messaging/pull/1058 | app/red-hat-konflux | failed
+io-gathering-service | 1109 | chore(deps): update pre-commit hook renovatebot/pre-commit-hooks to v45.3.2 | 2026-12-01T02:52:20Z | https://github.com/RedHatInsights/insights-operator-gathering-conditions-service/pull/1109 | app/red-hat-konflux | failed
+io-gathering-service | 1108 | chore(deps): update go dependencies | 2026-12-01T02:52:10Z | https://github.com/RedHatInsights/insights-operator-gathering-conditions-service/pull/1108 | app/red-hat-konflux | failed
+ccx-notification-writer | 1017 | chore(deps): update go dependencies | 2026-12-01T01:39:22Z | https://github.com/RedHatInsights/ccx-notification-writer/pull/1017 | app/red-hat-konflux | failed
+insights-results-aggregator | 2806 | chore(deps): update go dependencies | 2026-12-01T01:09:24Z | https://github.com/RedHatInsights/insights-results-aggregator/pull/2806 | app/red-hat-konflux | failed
+insights-results-aggregator-cleaner | 1169 | chore(deps): update pre-commit hook renovatebot/pre-commit-hooks to v45.3.2 | 2026-12-01T01:00:08Z | https://github.com/RedHatInsights/insights-results-aggregator-cleaner/pull/1169 | app/red-hat-konflux | failed
+insights-results-aggregator-cleaner | 1168 | chore(deps): update go dependencies | 2026-12-01T00:59:56Z | https://github.com/RedHatInsights/insights-results-aggregator-cleaner/pull/1168 | app/red-hat-konflux | failed
+ccx-insights-content-template-renderer | 739 | Update pre-commit hook renovatebot/pre-commit-hooks to v45.3.2 | 2026-12-01T00:59:06Z | https://github.com/RedHatInsights/insights-content-template-renderer/pull/739 | app/red-hat-konflux | failed
+ccx-insights-content-template-renderer | 738 | Update dependency boto3 to v1.44.13 | 2026-12-01T00:58:54Z | https://github.com/RedHatInsights/insights-content-template-renderer/pull/738 | app/red-hat-konflux | failed
 insights-results-aggregator | 2805 | chore(deps): update pre-commit hook renovatebot/pre-commit-hooks to v45 | 2026-11-30T00:42:01Z | https://github.com/RedHatInsights/insights-results-aggregator/pull/2805 | app/red-hat-konflux | failed
 ccx-smart-proxy | 1888 | Update Ruby dependencies | 2026-11-28T04:45:20Z | https://github.com/RedHatInsights/insights-results-smart-proxy/pull/1888 | app/red-hat-konflux | failed
 ccx-smart-proxy | 1885 | Update Go dependencies | 2026-11-27T00:38:44Z | https://github.com/RedHatInsights/insights-results-smart-proxy/pull/1885 | app/red-hat-konflux | failed
