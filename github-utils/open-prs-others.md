@@ -1,4 +1,4 @@
-# Open Pull Requests (Others) - 2026/12/12 19:03:15
+# Open Pull Requests (Others) - 2026/12/13 18:35:03
 repo | pr_id | title | date_created | url | author | ci_status
 ---|---|---|---|---|---|---
 ccx-notification-service | 1305 | revert the empty value fallback in the cron job commands | 2026-12-11T20:58:47Z | https://github.com/RedHatInsights/ccx-notification-service/pull/1305 | Bee-lee | ok
