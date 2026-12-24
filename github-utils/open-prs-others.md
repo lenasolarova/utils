@@ -1,4 +1,4 @@
-# Open Pull Requests (Others) - 2026/12/23 11:00:58
+# Open Pull Requests (Others) - 2026/12/24 11:01:01
 repo | pr_id | title | date_created | url | author | ci_status
 ---|---|---|---|---|---|---
 ccx-notification-writer | 1032 | [CCXDEV-15307] Serve config via ClowdApp ConfigMap | 2026-12-18T12:01:32Z | https://github.com/RedHatInsights/ccx-notification-writer/pull/1032 | juandspy | ok
