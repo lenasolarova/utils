@@ -1,4 +1,4 @@
-# Open Pull Requests (Others) - 2026/12/24 11:01:01
+# Open Pull Requests (Others) - 2026/12/25 11:12:10
 repo | pr_id | title | date_created | url | author | ci_status
 ---|---|---|---|---|---|---
 ccx-notification-writer | 1032 | [CCXDEV-15307] Serve config via ClowdApp ConfigMap | 2026-12-18T12:01:32Z | https://github.com/RedHatInsights/ccx-notification-writer/pull/1032 | juandspy | ok
@@ -8,4 +8,4 @@ insights-results-aggregator-exporter | 1076 | [CCXDEV-15307] Serve config via Cl
 insights-results-aggregator-cleaner | 1197 | [CCXDEV-15307] Serve config via ClowdApp ConfigMap | 2026-12-18T11:59:38Z | https://github.com/RedHatInsights/insights-results-aggregator-cleaner/pull/1197 | juandspy | ok
 io-gathering-service | 1138 | [CCXDEV-15307] Serve config via ClowdApp ConfigMap | 2026-12-18T11:46:14Z | https://github.com/RedHatInsights/insights-operator-gathering-conditions-service/pull/1138 | juandspy | ok
 insights-results-aggregator | 2830 | [CCXDEV-15307] Serve config via ClowdApp ConfigMap | 2026-12-18T11:44:32Z | https://github.com/RedHatInsights/insights-results-aggregator/pull/2830 | juandspy | ok
-io-gathering-service | 371 | Drop legacy building | 2025-03-28T12:35:04Z | https://github.com/RedHatInsights/insights-operator-gathering-conditions-service/pull/371 | ikerreyes | failed
+io-gathering-service | 371 | Drop legacy building | 2025-03-28T12:35:04Z | https://github.com/RedHatInsights/insights-operator-gathering-conditions-service/pull/371 | ikerreyes | ok
