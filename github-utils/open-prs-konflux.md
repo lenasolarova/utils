@@ -1,4 +1,4 @@
-# Open Pull Requests (app/red-hat-konflux) - 2026/12/29 11:48:10
+# Open Pull Requests (app/red-hat-konflux) - 2026/12/30 11:24:08
 repo | pr_id | title | date_created | url | author | ci_status
 ---|---|---|---|---|---|---
 ccx-smart-proxy | 1899 | Update module golang.org/x/net to v0.64.0 [SECURITY] | 2026-12-11T02:30:03Z | https://github.com/RedHatInsights/insights-results-smart-proxy/pull/1899 | app/red-hat-konflux | failed
